@@ -64,7 +64,7 @@ export default function LandingPage() {
       />
 
       <header className="max-w-7xl mx-auto px-6 py-6 flex items-center justify-between">
-        <a href="/" className="flex items-center gap-3">
+        <a href="" className="flex items-center gap-3">
           {/* Placeholder logo - replace with your SVG or Image component */}
           <svg
             width="40"
@@ -82,21 +82,21 @@ export default function LandingPage() {
         </a>
 
         <nav className="flex items-center gap-4">
-          <a href="/pricing" className="text-sm font-medium hover:underline">
+          <a href="" className="text-sm font-medium hover:underline">
             Pricing
           </a>
-          <a href="/docs" className="text-sm font-medium text-gray-600 hover:underline">
+          <a href="" className="text-sm font-medium text-gray-600 hover:underline">
             Docs
           </a>
           <div className="hidden sm:flex items-center gap-2">
             <a
-              href="/auth/login"
+              // href="/auth/login"
               className="px-4 py-2 rounded-md text-sm font-medium border border-gray-200 hover:bg-gray-100"
             >
               Log in
             </a>
             <a
-              href="/auth/signup"
+              // href="/auth/signup"
               className="px-4 py-2 rounded-md text-sm font-semibold bg-blue-600 text-white shadow hover:brightness-105"
             >
               Sign up
@@ -120,14 +120,14 @@ export default function LandingPage() {
 
             <div className="mt-8 flex flex-wrap gap-3">
               <a
-                href="/auth/signup"
+                // href="/auth/signup"
                 className="inline-flex items-center gap-2 px-5 py-3 rounded-md bg-blue-600 text-white font-semibold shadow hover:brightness-105"
               >
                 Start free trial
                 <span className="ml-1 text-sm opacity-80">— no card required</span>
               </a>
 
-              <a href="/docs#getting-started" className="inline-flex items-center gap-2 px-5 py-3 rounded-md border border-gray-200">
+              <a href="" className="inline-flex items-center gap-2 px-5 py-3 rounded-md border border-gray-200">
                 Learn how it works
               </a>
             </div>
@@ -194,10 +194,10 @@ export default function LandingPage() {
               </div>
 
               <div className="mt-4 flex gap-2">
-                <a href="/auth/signup" className="flex-1 text-center py-2 rounded-md border border-gray-200">
+                <a href="" className="flex-1 text-center py-2 rounded-md border border-gray-200">
                   Try it
                 </a>
-                <a href="/pricing" className="flex-1 text-center py-2 rounded-md bg-blue-600 text-white font-semibold">
+                <a href="" className="flex-1 text-center py-2 rounded-md bg-blue-600 text-white font-semibold">
                   Subscribe
                 </a>
               </div>
@@ -254,7 +254,7 @@ export default function LandingPage() {
                 <li>Basic bundle support</li>
                 <li>Email support</li>
               </ul>
-              <a href="/auth/signup" className="mt-6 inline-block px-6 py-3 rounded-md bg-blue-600 text-white font-semibold">
+              <a href="" className="mt-6 inline-block px-6 py-3 rounded-md bg-blue-600 text-white font-semibold">
                 Start free
               </a>
             </div>
@@ -268,7 +268,7 @@ export default function LandingPage() {
                 <li>Advanced bundle composition</li>
                 <li>Priority email support</li>
               </ul>
-              <a href="/pricing" className="mt-6 inline-block px-6 py-3 rounded-md border border-blue-600 font-semibold">
+              <a href="" className="mt-6 inline-block px-6 py-3 rounded-md border border-blue-600 font-semibold">
                 Subscribe
               </a>
             </div>
@@ -282,7 +282,7 @@ export default function LandingPage() {
                 <li>Dedicated account manager</li>
                 <li>Priority phone support</li>
               </ul>
-              <a href="/contact" className="mt-6 inline-block px-6 py-3 rounded-md border border-gray-200">
+              <a href="" className="mt-6 inline-block px-6 py-3 rounded-md border border-gray-200">
                 Contact sales
               </a>
             </div>
@@ -304,13 +304,13 @@ export default function LandingPage() {
           </div>
 
           <div className="flex items-center gap-6">
-            <a href="/privacy" className="text-sm text-gray-600 hover:underline">
+            <a href="" className="text-sm text-gray-600 hover:underline">
               Privacy
             </a>
-            <a href="/terms" className="text-sm text-gray-600 hover:underline">
+            <a href="" className="text-sm text-gray-600 hover:underline">
               Terms
             </a>
-            <a href="/contact" className="text-sm text-gray-600 hover:underline">
+            <a href="" className="text-sm text-gray-600 hover:underline">
               Contact
             </a>
           </div>
